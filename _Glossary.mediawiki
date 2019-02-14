@@ -1,1 +1,1 @@
--[Glossary](./glossary)
+ - [Glossary](./glossary)
